@@ -1,0 +1,18 @@
+
+import 'package:flutter/material.dart';
+
+class LocationScreen extends StatelessWidget {
+  const LocationScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text("Location Screen"),
+      ),
+      body: Center(
+        child: Text("This is the Location Screen"),
+      ),
+    );
+  }
+}
